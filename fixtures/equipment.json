@@ -1,0 +1,41 @@
+{
+  "peers": [
+    "furnace",
+    "scan",
+    "logger-A",
+    "logger-B",
+    "logger-C",
+    "receiver"
+  ],
+  "zones": [
+    "near",
+    "deep"
+  ],
+  "cards": [
+    {
+      "id": "T-12",
+      "band_c": [
+        170,
+        182
+      ],
+      "hold_s": 120,
+      "max_gap_s": 31,
+      "restart_allowed": true
+    },
+    {
+      "id": "T-13",
+      "band_c": [
+        169,
+        183
+      ],
+      "hold_s": 150,
+      "max_gap_s": 31,
+      "restart_allowed": false
+    }
+  ],
+  "logger_specs": {
+    "drift_ppm": 250,
+    "anchor_error_ms": 350,
+    "samples_are_contact_readings": true
+  }
+}
